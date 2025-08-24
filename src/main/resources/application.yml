@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:todo;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_UPPER=false
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: true   # ← これがポイント（VM外からのアクセスを許可）
+# 必要なら全IFで待ち受け（通常は不要）
+# server:
+#   address: 0.0.0.0
