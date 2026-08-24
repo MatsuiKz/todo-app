@@ -10,7 +10,7 @@ TODO を管理する REST API アプリケーション。Spring Boot による�
 | アプリ名 | todo-app |
 | グループ / アーティファクト | `com.example` / `todo-app` |
 | バージョン | 0.0.1-SNAPSHOT |
-| 言語 / ランタイム | Java 21 |
+| 言語 / ランタイム | Java 25 |
 | フレームワーク | Spring Boot 3.5.5 |
 | ビルド | Maven（Maven Wrapper 同梱） |
 | DB | H2（インメモリ、PostgreSQL 互換モード） |
